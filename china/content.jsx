@@ -29,6 +29,8 @@ const BANQUETS = [
     dateEn: "Saturday, 19 December 2026",
     mealCn: "中午",
     mealEn: "Lunch",
+    timeCn: "12:00",        // start time, shown next to 中午 / Lunch
+    timeEn: "12:00 PM",
     venueCn: "北京丽亭华苑酒店",
     venueEn: "Radisson Hotel",
     address: "",

@@ -24,8 +24,8 @@ const Banquets = () =>
                 <h3 className="cn">{b.city}</h3>
                 <div className="banquet-meaning"><span className="cn">{b.meaningCn}</span> · <i>{b.meaningEn}</i></div>
                 <div className="where">{b.cityEn}</div>
-                <div className="when cn">{b.dateCn.slice(5)}（{b.weekdayCn}）· {b.mealCn}</div>
-                <div className="when">{b.dateEn} · {b.mealEn}</div>
+                <div className="when cn">{b.dateCn.slice(5)}（{b.weekdayCn}）· {b.mealCn}{b.timeCn ? " " + b.timeCn : ""}</div>
+                <div className="when">{b.dateEn} · {b.mealEn}{b.timeEn ? " · " + b.timeEn : ""}</div>
                 <div className="addr" style={{ marginTop: 12 }}>
                   {venue ?
                     <><span className="cn">{b.venueCn}</span>{b.venueCn && b.venueEn && " · "}{b.venueEn}</> :
